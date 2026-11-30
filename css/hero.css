@@ -1,8 +1,8 @@
 .hero {
   background-color: #2e2f42;
   padding: 188px 0;
+  text-align: center;
 }
-
 .hero-title {
   max-width: 496px;
   margin: 0 auto 48px;
